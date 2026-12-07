@@ -28,7 +28,7 @@ default-members = [
 resolver = "2"
 
 [workspace.package]
-version = "1.0.5"
+version = "1.0.6"
 edition = "2024"
 
 [workspace.dependencies]
@@ -45,7 +45,7 @@ tracing      = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 metrics      = "0.24.6"
 metrics-exporter-prometheus = "0.18.3"
-bcrypt       = "0.19.1"
+bcrypt       = "0.19.2"
 rust-embed   = { version = "8",    features = ["debug-embed"] }
 mime_guess   = "2"
 arc-swap     = "1"

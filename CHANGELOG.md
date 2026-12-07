@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.6] - 2026-12-07
+
+### Security
+- Bumped `bcrypt` from 0.19.1 to 0.19.2 to clear a Dependabot advisory (medium): verifying a password containing non-ASCII characters could panic. `bcrypt` backs password checks for source, admin, and user logins, so a crafted login attempt could crash the handling task.
+
+[1.0.6]: https://github.com/nilicule/rustyice/releases/tag/v1.0.6
+
 ## [1.0.5] - 2026-11-03
 
 ### Security
